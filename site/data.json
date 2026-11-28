@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping hostshift \u00b7 pushed 28 Nov",
+  "shipping cloud-security-posture \u00b7 pushed 28 Nov",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-11-28T08:32:13Z",
+   "pushed_at": "2026-11-28T14:42:58Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "hostshift",
-   "description": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
-   "pushed_at": "2026-11-28T09:41:42Z",
-   "url": "https://github.com/itsoumya-d/hostshift"
-  },
-  {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-11-28T09:39:51Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
-  },
-  {
-   "name": "cross-border-mobility-compliance",
-   "description": "Cross-border mobility compliance: A1/CoC, PWN, visa, PE risk, tax & duty of care \u2014 Java Spring Boot + Angular traveler next-action inbox",
-   "pushed_at": "2026-11-28T09:13:30Z",
-   "url": "https://github.com/itsoumya-d/cross-border-mobility-compliance"
-  },
-  {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-11-28T08:37:19Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "cloud-security-posture",
+   "description": "Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit.",
+   "pushed_at": "2026-11-28T16:43:38Z",
+   "url": "https://github.com/itsoumya-d/cloud-security-posture"
   },
   {
    "name": "llm-control-plane",
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-11-28T08:32:13Z",
+   "pushed_at": "2026-11-28T14:42:58Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
   },
   {
-   "name": "aimer-pos-settlement",
-   "description": "TypeScript/React restaurant POS settlement: GST, split payments, refunds, fees, cash variance",
-   "pushed_at": "2026-11-28T07:58:29Z",
-   "url": "https://github.com/itsoumya-d/aimer-pos-settlement"
+   "name": "meshauth",
+   "description": "WebAuthn/Passkey passwordless authentication and cryptographic source signatures",
+   "pushed_at": "2026-11-28T13:33:51Z",
+   "url": "https://github.com/itsoumya-d/meshauth"
+  },
+  {
+   "name": "syncforge",
+   "description": "CRDT local-first state and continual agent memory synchronization engine",
+   "pushed_at": "2026-11-28T12:27:13Z",
+   "url": "https://github.com/itsoumya-d/syncforge"
+  },
+  {
+   "name": "pulsenet",
+   "description": "Privacy-first client-side analytics with bounded delivery recovery",
+   "pushed_at": "2026-11-28T11:33:13Z",
+   "url": "https://github.com/itsoumya-d/pulsenet"
+  },
+  {
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-11-28T11:10:48Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
   }
  ],
  "languages": [
@@ -551,7 +551,7 @@
   ],
   [
    "HTML",
-   5
+   4
   ],
   [
    "JavaScript",
@@ -567,7 +567,7 @@
   ],
   [
    "Other",
-   8
+   9
   ]
  ],
  "ci": {
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 3980,
+  "total": 3998,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[hostshift](https://github.com/itsoumya-d/hostshift)**: HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal. \u00b7 pushed 28 Nov 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 28 Nov 2026\n- **[cross-border-mobility-compliance](https://github.com/itsoumya-d/cross-border-mobility-compliance)**: Cross-border mobility compliance: A1/CoC, PWN, visa, PE risk, tax & duty of care \u2014 Java Spring Boot + Angular traveler next-action inbox \u00b7 pushed 28 Nov 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 28 Nov 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 28 Nov 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[cloud-security-posture](https://github.com/itsoumya-d/cloud-security-posture)**: Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit. \u00b7 pushed 28 Nov 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 28 Nov 2026\n- **[meshauth](https://github.com/itsoumya-d/meshauth)**: WebAuthn/Passkey passwordless authentication and cryptographic source signatures \u00b7 pushed 28 Nov 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 28 Nov 2026\n- **[pulsenet](https://github.com/itsoumya-d/pulsenet)**: Privacy-first client-side analytics with bounded delivery recovery \u00b7 pushed 28 Nov 2026"
   },
   {
    "id": "quality",
@@ -722,7 +722,7 @@
     "tools",
     "know"
    ],
-   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 24%, Go 5%, HTML 5%, JavaScript 4%, C# 4%."
+   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 24%, Go 5%, HTML 4%, JavaScript 4%, C# 4%."
   },
   {
    "id": "apps",
