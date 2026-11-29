@@ -1,5 +1,5 @@
 {
- "synced": "2026-11-28",
+ "synced": "2026-11-29",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping cloud-security-posture \u00b7 pushed 28 Nov",
+  "shipping llm-control-plane \u00b7 pushed 29 Nov",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-11-28T14:42:58Z",
+   "pushed_at": "2026-11-29T00:29:44Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,16 +500,16 @@
  ],
  "recent": [
   {
+   "name": "llm-control-plane",
+   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
+   "pushed_at": "2026-11-29T00:29:44Z",
+   "url": "https://github.com/itsoumya-d/llm-control-plane"
+  },
+  {
    "name": "cloud-security-posture",
    "description": "Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit.",
    "pushed_at": "2026-11-28T16:43:38Z",
    "url": "https://github.com/itsoumya-d/cloud-security-posture"
-  },
-  {
-   "name": "llm-control-plane",
-   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-11-28T14:42:58Z",
-   "url": "https://github.com/itsoumya-d/llm-control-plane"
   },
   {
    "name": "meshauth",
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 3998,
+  "total": 4000,
   "label": "contributions in the last year",
   "stats": [
    [
-    "192",
+    "191",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "52d",
+    "53d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[cloud-security-posture](https://github.com/itsoumya-d/cloud-security-posture)**: Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit. \u00b7 pushed 28 Nov 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 28 Nov 2026\n- **[meshauth](https://github.com/itsoumya-d/meshauth)**: WebAuthn/Passkey passwordless authentication and cryptographic source signatures \u00b7 pushed 28 Nov 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 28 Nov 2026\n- **[pulsenet](https://github.com/itsoumya-d/pulsenet)**: Privacy-first client-side analytics with bounded delivery recovery \u00b7 pushed 28 Nov 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 29 Nov 2026\n- **[cloud-security-posture](https://github.com/itsoumya-d/cloud-security-posture)**: Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit. \u00b7 pushed 28 Nov 2026\n- **[meshauth](https://github.com/itsoumya-d/meshauth)**: WebAuthn/Passkey passwordless authentication and cryptographic source signatures \u00b7 pushed 28 Nov 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 28 Nov 2026\n- **[pulsenet](https://github.com/itsoumya-d/pulsenet)**: Privacy-first client-side analytics with bounded delivery recovery \u00b7 pushed 28 Nov 2026"
   },
   {
    "id": "quality",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 28 Nov 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 29 Nov 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
