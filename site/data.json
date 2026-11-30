@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping bitwarden-desktop-vault-ipc \u00b7 pushed 29 Nov",
+  "shipping llm-control-plane \u00b7 pushed 30 Nov",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-11-29T14:42:41Z",
+   "pushed_at": "2026-11-30T08:23:26Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,39 +500,39 @@
  ],
  "recent": [
   {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-11-29T14:51:11Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
-  },
-  {
    "name": "llm-control-plane",
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-11-29T14:42:41Z",
+   "pushed_at": "2026-11-30T08:23:26Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
   },
   {
-   "name": "edgeinfer",
-   "description": "Client-side WebGPU/WASM ONNX inference and Matryoshka embedding engine",
-   "pushed_at": "2026-11-29T12:28:00Z",
-   "url": "https://github.com/itsoumya-d/edgeinfer"
+   "name": "ghostsearch",
+   "description": "Client-side full-text and multimodal document retrieval engine",
+   "pushed_at": "2026-11-30T08:15:05Z",
+   "url": "https://github.com/itsoumya-d/ghostsearch"
   },
   {
-   "name": "cross-border-mobility-compliance",
-   "description": "Cross-border mobility compliance: A1/CoC, PWN, visa, PE risk, tax & duty of care \u2014 Java Spring Boot + Angular traveler next-action inbox",
-   "pushed_at": "2026-11-29T12:26:47Z",
-   "url": "https://github.com/itsoumya-d/cross-border-mobility-compliance"
+   "name": "surface-karya",
+   "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
+   "pushed_at": "2026-11-30T07:56:34Z",
+   "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-11-29T11:50:09Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "syncforge",
+   "description": "CRDT local-first state and continual agent memory synchronization engine",
+   "pushed_at": "2026-11-30T07:26:13Z",
+   "url": "https://github.com/itsoumya-d/syncforge"
+  },
+  {
+   "name": "govpass",
+   "description": "Government forms navigator and auto-fill assistant (React Native + Expo)",
+   "pushed_at": "2026-11-30T07:11:31Z",
+   "url": "https://github.com/itsoumya-d/govpass"
   },
   {
    "name": "broadcast-control-service",
    "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-11-29T11:02:12Z",
+   "pushed_at": "2026-11-30T05:50:05Z",
    "url": "https://github.com/itsoumya-d/broadcast-control-service"
   }
  ],
@@ -543,7 +543,7 @@
   ],
   [
    "TypeScript",
-   25
+   24
   ],
   [
    "Go",
@@ -554,11 +554,11 @@
    4
   ],
   [
-   "JavaScript",
+   "C#",
    4
   ],
   [
-   "C#",
+   "JavaScript",
    4
   ],
   [
@@ -567,7 +567,7 @@
   ],
   [
    "Other",
-   8
+   9
   ]
  ],
  "ci": {
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4076,
+  "total": 4131,
   "label": "contributions in the last year",
   "stats": [
    [
-    "191",
+    "192",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "53d",
+    "54d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 29 Nov 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 29 Nov 2026\n- **[edgeinfer](https://github.com/itsoumya-d/edgeinfer)**: Client-side WebGPU/WASM ONNX inference and Matryoshka embedding engine \u00b7 pushed 29 Nov 2026\n- **[cross-border-mobility-compliance](https://github.com/itsoumya-d/cross-border-mobility-compliance)**: Cross-border mobility compliance: A1/CoC, PWN, visa, PE risk, tax & duty of care \u2014 Java Spring Boot + Angular traveler next-action inbox \u00b7 pushed 29 Nov 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 29 Nov 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 30 Nov 2026\n- **[ghostsearch](https://github.com/itsoumya-d/ghostsearch)**: Client-side full-text and multimodal document retrieval engine \u00b7 pushed 30 Nov 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 30 Nov 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 30 Nov 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 30 Nov 2026"
   },
   {
    "id": "quality",
@@ -722,7 +722,7 @@
     "tools",
     "know"
    ],
-   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 25%, Go 5%, HTML 4%, JavaScript 4%, C# 4%."
+   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 24%, Go 5%, HTML 4%, C# 4%, JavaScript 4%."
   },
   {
    "id": "apps",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 29 Nov 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 30 Nov 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
