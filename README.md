@@ -11,7 +11,32 @@
 [![GitHub](https://img.shields.io/badge/GitHub-itsoumya--d-181717?style=for-the-badge&logo=github)](https://github.com/itsoumya-d)
 [![Email](https://img.shields.io/badge/Email-soumyadebnath1619%40gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:soumyadebnath1619@gmail.com)
 
-Kolkata, India &middot; Open to Relocation & Remote (Global) &middot; 5+ Years Professional Delivery &middot; Coding since 2017
+Kolkata, India &middot; Open to visa-sponsored relocation (NL &middot; DE &middot; NZ &middot; UK &middot; AU) and global remote &middot; 5+ Years Professional Delivery &middot; Coding since 2017
+
+[![EU Blue Card](https://img.shields.io/badge/EU%20Blue%20Card-%C2%A718g%20IT%20route-003399?style=flat-square)](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card/)
+[![NL HSM](https://img.shields.io/badge/NL-Highly%20Skilled%20Migrant-FF6B00?style=flat-square)](https://ind.nl/en/residence-permits/work/highly-skilled-migrant)
+[![NZ AEWV](https://img.shields.io/badge/NZ-Accredited%20Employer%20Work%20Visa-000000?style=flat-square)](https://www.immigration.govt.nz/visas/accredited-employer-work-visa/)
+[![UK Skilled Worker](https://img.shields.io/badge/UK-Skilled%20Worker-012169?style=flat-square)](https://www.gov.uk/skilled-worker-visa)
+
+</div>
+
+---
+
+## Proof Dashboard
+
+<div align="center">
+
+[![llm-control-plane CI](https://github.com/itsoumya-d/llm-control-plane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/itsoumya-d/llm-control-plane/actions/workflows/ci.yml)
+[![certiflow-ai CI](https://github.com/itsoumya-d/certiflow-ai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/itsoumya-d/certiflow-ai/actions/workflows/ci.yml)
+[![edgeinfer CI](https://github.com/itsoumya-d/edgeinfer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/itsoumya-d/edgeinfer/actions/workflows/ci.yml)
+
+[![llm-control-plane tests](https://img.shields.io/badge/llm--control--plane-50%20tests-brightgreen?style=flat-square)](https://github.com/itsoumya-d/llm-control-plane)
+[![certiflow-ai tests](https://img.shields.io/badge/certiflow--ai-125%20tests-brightgreen?style=flat-square)](https://github.com/itsoumya-d/certiflow-ai)
+[![edgeinfer tests](https://img.shields.io/badge/edgeinfer-74%20tests-brightgreen?style=flat-square)](https://github.com/itsoumya-d/edgeinfer)
+
+<img width="100%" alt="GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsoumya-d&theme=github" />
+<img width="49%" alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsoumya-d&theme=github" />
+<img width="49%" alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=itsoumya-d&hide_border=true&theme=github" />
 
 </div>
 
@@ -41,9 +66,9 @@ Kolkata, India &middot; Open to Relocation & Remote (Global) &middot; 5+ Years P
 
 ## 🔎 Selected Proof of Work
 
-Public source and CI checked on **29 October 2026**. “Merged” means included in the repository, not deployed to users. Open PRs are labelled Open; green CI is not a deployment claim.
+Public source and CI checked on **30 October 2026**. “Merged” means included in the repository, not deployed to users. Open PRs are labelled Open; green CI is not a deployment claim.
 
-* **LLM platform · llm-control-plane:** Provider-agnostic LLM gateway and evaluation control plane with ordered failover, per-tenant rate limits, cost attribution, PII redaction, SHA-256 hash-chained audit log, versioned eval datasets, deterministic scorers, Prometheus metrics and a FastAPI adapter. **45 tests, 93% coverage**, green CI on Python 3.9/3.11/3.12. [Source](https://github.com/itsoumya-d/llm-control-plane) · [Architecture](https://github.com/itsoumya-d/llm-control-plane/blob/main/docs/ARCHITECTURE.md)
+* **LLM platform · llm-control-plane:** Provider-agnostic LLM gateway and evaluation control plane with ordered failover, per-tenant rate limits, cost attribution, PII redaction, SHA-256 hash-chained audit log, versioned eval datasets, deterministic scorers, Prometheus metrics and a FastAPI adapter. **50 tests, 93% coverage**, green CI on Python 3.9/3.11/3.12. [Source](https://github.com/itsoumya-d/llm-control-plane) · [Architecture](https://github.com/itsoumya-d/llm-control-plane/blob/main/docs/ARCHITECTURE.md)
 * **Rust/Python spatial systems · Shado / Factory Monitor:** 13-crate Rust 2024 workspace, 434 tests, 7/7 CI jobs, typed spatial contracts, REST/WebSocket APIs, TimescaleDB, and ERP/MES integrations (OPC UA, Modbus, ONVIF). [Source](https://github.com/itsoumya-d/factory-monitor)
 * **Queue reliability · FieldLens:** Merged same-runtime serialization, persisted retries and shared create/update/delete dispatch. The [case study](./case-studies/fieldlens-offline-engine.md) links source, regression evidence and remaining delivery limits. Browser recording is a separate draft; a working web app is not yet demonstrated.
 * **Reviewable developer tooling · Motion MCP:** A [runnable, credential-free patch walkthrough](https://github.com/itsoumya-d/motion-mcp/blob/9f1787443c959b39866225eecd40d1fe052675d2/examples/patch-review/README.md) demonstrates import inspection, text-anchor insertion, repeatability and guarded no-ops. [Merged PR #2](https://github.com/itsoumya-d/motion-mcp/pull/2) · [Node 22/24 CI](https://github.com/itsoumya-d/motion-mcp/actions/runs/37775446846). Hand-written fixtures; no live AI or semantic code-review claim.
@@ -136,6 +161,10 @@ An experimental suite exploring client-side P2P systems and distributed edge exe
 * **GitHub:** [github.com/itsoumya-d](https://github.com/itsoumya-d)
 
 ### Verified credentials
+
+[![Anthropic: Building with the Claude API](https://img.shields.io/badge/Anthropic-Building%20with%20the%20Claude%20API-CC785C?style=flat-square)](https://academy.claude.com/badges/f1de3ec2-3d44-48a9-a1fe-3d05f9f1122a)
+[![Anthropic: MCP Advanced](https://img.shields.io/badge/Anthropic-MCP%20Advanced-CC785C?style=flat-square)](https://academy.claude.com/badges/2cc5045b-85c1-43cd-aeb8-e0ea7f3dac59)
+[![HackerRank SQL](https://img.shields.io/badge/HackerRank-SQL%20Intermediate-00EA64?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/c5a80e6adda0)
 
 * **Anthropic Building with the Claude API** — [verify](https://academy.claude.com/badges/f1de3ec2-3d44-48a9-a1fe-3d05f9f1122a) — credential `f1de3ec2-3d44-48a9-a1fe-3d05f9f1122a`
 * **HackerRank SQL (Intermediate)** — [verify](https://www.hackerrank.com/certificates/c5a80e6adda0) — credential `c5a80e6adda0`
