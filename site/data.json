@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-03",
+ "synced": "2026-12-04",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping syncforge \u00b7 pushed 3 Dec",
+  "shipping motion-mcp \u00b7 pushed 4 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-03T05:51:17Z",
+   "pushed_at": "2026-12-04T06:32:29Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -333,7 +333,7 @@
    ],
    "demo": "https://huggingface.co/spaces/itssoumyad/heros-rl",
    "url": "https://github.com/itsoumya-d/HEROS-RL",
-   "pushed_at": "2026-12-03T09:05:52Z",
+   "pushed_at": "2026-12-04T03:44:38Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "syncforge",
-   "description": "CRDT local-first state and continual agent memory synchronization engine",
-   "pushed_at": "2026-12-03T12:10:10Z",
-   "url": "https://github.com/itsoumya-d/syncforge"
+   "name": "motion-mcp",
+   "description": "Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation.",
+   "pushed_at": "2026-12-04T07:34:19Z",
+   "url": "https://github.com/itsoumya-d/motion-mcp"
   },
   {
-   "name": "pulsenet",
-   "description": "Privacy-first client-side analytics with bounded delivery recovery",
-   "pushed_at": "2026-12-03T12:09:41Z",
-   "url": "https://github.com/itsoumya-d/pulsenet"
-  },
-  {
-   "name": "document-control-api",
-   "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
-   "pushed_at": "2026-12-03T11:55:19Z",
-   "url": "https://github.com/itsoumya-d/document-control-api"
+   "name": "surface-karya",
+   "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
+   "pushed_at": "2026-12-04T07:24:23Z",
+   "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
    "name": "survey-analytics-privacy-runtime",
    "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-03T11:35:39Z",
+   "pushed_at": "2026-12-04T07:08:00Z",
    "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
   },
   {
-   "name": "gcp-workspace-identity-governor",
-   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
-   "pushed_at": "2026-12-03T11:06:32Z",
-   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
+   "name": "syncforge",
+   "description": "CRDT local-first state and continual agent memory synchronization engine",
+   "pushed_at": "2026-12-04T06:53:17Z",
+   "url": "https://github.com/itsoumya-d/syncforge"
   },
   {
-   "name": "dotnet-enterprise-api",
-   "description": "ASP.NET Core orders API: C#, REST, OpenAPI/Swagger, EF Core, validation and integration tests",
-   "pushed_at": "2026-12-03T10:45:56Z",
-   "url": "https://github.com/itsoumya-d/dotnet-enterprise-api"
+   "name": "bitwarden-desktop-vault-ipc",
+   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
+   "pushed_at": "2026-12-04T06:41:11Z",
+   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
+  },
+  {
+   "name": "k8s-runtime-admission-guard",
+   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
+   "pushed_at": "2026-12-04T06:40:21Z",
+   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4368,
+  "total": 4398,
   "label": "contributions in the last year",
   "stats": [
    [
-    "195",
+    "196",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "57d",
+    "58d",
     "current streak"
    ]
   ]
@@ -630,7 +630,7 @@
     "show me one",
     "standout"
    ],
-   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 3 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
+   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 4 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
   },
   {
    "id": "now",
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 3 Dec 2026\n- **[pulsenet](https://github.com/itsoumya-d/pulsenet)**: Privacy-first client-side analytics with bounded delivery recovery \u00b7 pushed 3 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 3 Dec 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 3 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 3 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[motion-mcp](https://github.com/itsoumya-d/motion-mcp)**: Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation. \u00b7 pushed 4 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 4 Dec 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 4 Dec 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 4 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 4 Dec 2026"
   },
   {
    "id": "quality",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 3 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 4 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
@@ -807,7 +807,7 @@
     "experiment",
     "reflexion"
    ],
-   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 3 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
+   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 4 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
   },
   {
    "id": "lens:performance",
