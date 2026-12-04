@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping motion-mcp \u00b7 pushed 4 Dec",
+  "shipping certiflow-ai \u00b7 pushed 4 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -333,7 +333,7 @@
    ],
    "demo": "https://huggingface.co/spaces/itssoumyad/heros-rl",
    "url": "https://github.com/itsoumya-d/HEROS-RL",
-   "pushed_at": "2026-12-04T03:44:38Z",
+   "pushed_at": "2026-12-04T10:59:52Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "motion-mcp",
-   "description": "Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation.",
-   "pushed_at": "2026-12-04T07:34:19Z",
-   "url": "https://github.com/itsoumya-d/motion-mcp"
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-04T14:30:47Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
+  },
+  {
+   "name": "zeroq",
+   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
+   "pushed_at": "2026-12-04T12:32:30Z",
+   "url": "https://github.com/itsoumya-d/zeroq"
   },
   {
    "name": "surface-karya",
    "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
-   "pushed_at": "2026-12-04T07:24:23Z",
+   "pushed_at": "2026-12-04T12:31:01Z",
    "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-04T07:08:00Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "hostshift",
+   "description": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
+   "pushed_at": "2026-12-04T12:06:38Z",
+   "url": "https://github.com/itsoumya-d/hostshift"
   },
   {
-   "name": "syncforge",
-   "description": "CRDT local-first state and continual agent memory synchronization engine",
-   "pushed_at": "2026-12-04T06:53:17Z",
-   "url": "https://github.com/itsoumya-d/syncforge"
+   "name": "HEROS-RL",
+   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
+   "pushed_at": "2026-12-04T10:59:52Z",
+   "url": "https://github.com/itsoumya-d/HEROS-RL"
   },
   {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-04T06:41:11Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
-  },
-  {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-04T06:40:21Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+   "name": "cross-border-mobility-compliance",
+   "description": "Cross-border mobility compliance engine for A1/CoC, PWN, visa, permanent-establishment risk, and tax tracking in Java Spring Boot and Angular.",
+   "pushed_at": "2026-12-04T10:28:34Z",
+   "url": "https://github.com/itsoumya-d/cross-border-mobility-compliance"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 4398,
+  "total": 4414,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[motion-mcp](https://github.com/itsoumya-d/motion-mcp)**: Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation. \u00b7 pushed 4 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 4 Dec 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 4 Dec 2026\n- **[syncforge](https://github.com/itsoumya-d/syncforge)**: CRDT local-first state and continual agent memory synchronization engine \u00b7 pushed 4 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 4 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 4 Dec 2026\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 4 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 4 Dec 2026\n- **[hostshift](https://github.com/itsoumya-d/hostshift)**: HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal. \u00b7 pushed 4 Dec 2026\n- **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts. \u00b7 pushed 4 Dec 2026"
   },
   {
    "id": "quality",
