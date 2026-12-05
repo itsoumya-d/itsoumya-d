@@ -192,7 +192,7 @@
  },
  "kpis": [
   [
-   "250",
+   "252",
    "public repos"
   ],
   [
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping certiflow-ai \u00b7 pushed 4 Dec",
+  "shipping broadcast-control-service \u00b7 pushed 5 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,50 +500,50 @@
  ],
  "recent": [
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-04T14:30:47Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
-  },
-  {
-   "name": "zeroq",
-   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
-   "pushed_at": "2026-12-04T12:32:30Z",
-   "url": "https://github.com/itsoumya-d/zeroq"
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-05T07:24:45Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
   },
   {
    "name": "surface-karya",
    "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
-   "pushed_at": "2026-12-04T12:31:01Z",
+   "pushed_at": "2026-12-05T07:06:17Z",
    "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
-   "name": "hostshift",
-   "description": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
-   "pushed_at": "2026-12-04T12:06:38Z",
-   "url": "https://github.com/itsoumya-d/hostshift"
+   "name": "ghostsearch",
+   "description": "Client-side full-text and multimodal document retrieval engine",
+   "pushed_at": "2026-12-05T04:54:17Z",
+   "url": "https://github.com/itsoumya-d/ghostsearch"
   },
   {
-   "name": "HEROS-RL",
-   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
-   "pushed_at": "2026-12-04T10:59:52Z",
-   "url": "https://github.com/itsoumya-d/HEROS-RL"
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-05T04:42:34Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
   },
   {
-   "name": "cross-border-mobility-compliance",
-   "description": "Cross-border mobility compliance engine for A1/CoC, PWN, visa, permanent-establishment risk, and tax tracking in Java Spring Boot and Angular.",
-   "pushed_at": "2026-12-04T10:28:34Z",
-   "url": "https://github.com/itsoumya-d/cross-border-mobility-compliance"
+   "name": "document-control-api",
+   "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
+   "pushed_at": "2026-12-05T03:58:39Z",
+   "url": "https://github.com/itsoumya-d/document-control-api"
+  },
+  {
+   "name": "card-spend-control-guard",
+   "description": "Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs.",
+   "pushed_at": "2026-12-05T02:44:13Z",
+   "url": "https://github.com/itsoumya-d/card-spend-control-guard"
   }
  ],
  "languages": [
   [
    "Python",
-   49
+   48
   ],
   [
    "TypeScript",
-   25
+   24
   ],
   [
    "Go",
@@ -567,7 +567,7 @@
   ],
   [
    "Other",
-   8
+   10
   ]
  ],
  "ci": {
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4414,
+  "total": 4439,
   "label": "contributions in the last year",
   "stats": [
    [
-    "196",
+    "197",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "58d",
+    "59d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 4 Dec 2026\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 4 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 4 Dec 2026\n- **[hostshift](https://github.com/itsoumya-d/hostshift)**: HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal. \u00b7 pushed 4 Dec 2026\n- **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts. \u00b7 pushed 4 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 5 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 5 Dec 2026\n- **[ghostsearch](https://github.com/itsoumya-d/ghostsearch)**: Client-side full-text and multimodal document retrieval engine \u00b7 pushed 5 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 5 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 5 Dec 2026"
   },
   {
    "id": "quality",
@@ -722,7 +722,7 @@
     "tools",
     "know"
    ],
-   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 49%, TypeScript 25%, Go 5%, JavaScript 4%, C# 4%, HTML 3%."
+   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 24%, Go 5%, JavaScript 4%, C# 4%, HTML 3%."
   },
   {
    "id": "apps",
@@ -899,6 +899,7 @@
   "breezi-email-migration",
   "broadcast-control-service",
   "building-viewer",
+  "card-spend-control-guard",
   "centrix-sap-release-workflow",
   "certiflow-ai",
   "civic-data-integration",
@@ -941,6 +942,7 @@
   "eleven-platform-core",
   "embedded-sensor-core",
   "endpoint-compliance-service",
+  "endpoint-failover-guard",
   "enterprise-agentic-workflow-mesh",
   "enterprise-ai-workflow-orchestrator",
   "enterprise-iam-scim-core",
