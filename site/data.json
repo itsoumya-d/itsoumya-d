@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping broadcast-control-service \u00b7 pushed 5 Dec",
+  "shipping cloud-workspace-preflight \u00b7 pushed 5 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,6 +500,12 @@
  ],
  "recent": [
   {
+   "name": "cloud-workspace-preflight",
+   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
+   "pushed_at": "2026-12-05T07:57:19Z",
+   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+  },
+  {
    "name": "broadcast-control-service",
    "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
    "pushed_at": "2026-12-05T07:24:45Z",
@@ -528,12 +534,6 @@
    "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
    "pushed_at": "2026-12-05T03:58:39Z",
    "url": "https://github.com/itsoumya-d/document-control-api"
-  },
-  {
-   "name": "card-spend-control-guard",
-   "description": "Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs.",
-   "pushed_at": "2026-12-05T02:44:13Z",
-   "url": "https://github.com/itsoumya-d/card-spend-control-guard"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 4439,
+  "total": 4441,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 5 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 5 Dec 2026\n- **[ghostsearch](https://github.com/itsoumya-d/ghostsearch)**: Client-side full-text and multimodal document retrieval engine \u00b7 pushed 5 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 5 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 5 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 5 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 5 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 5 Dec 2026\n- **[ghostsearch](https://github.com/itsoumya-d/ghostsearch)**: Client-side full-text and multimodal document retrieval engine \u00b7 pushed 5 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 5 Dec 2026"
   },
   {
    "id": "quality",
