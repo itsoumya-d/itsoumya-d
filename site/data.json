@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-06",
+ "synced": "2026-12-07",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping certiflow-ai \u00b7 pushed 6 Dec",
+  "shipping broadcast-control-service \u00b7 pushed 7 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -333,7 +333,7 @@
    ],
    "demo": "https://huggingface.co/spaces/itssoumyad/heros-rl",
    "url": "https://github.com/itsoumya-d/HEROS-RL",
-   "pushed_at": "2026-12-05T13:02:52Z",
+   "pushed_at": "2026-12-07T04:59:45Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-06T15:25:14Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-07T07:47:12Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
   },
   {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-06T15:15:41Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+   "name": "surface-karya",
+   "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
+   "pushed_at": "2026-12-07T05:54:01Z",
+   "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-06T14:58:02Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
+   "name": "cloud-workspace-preflight",
+   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
+   "pushed_at": "2026-12-07T05:39:25Z",
+   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
   },
   {
-   "name": "llm-control-plane",
-   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-06T14:51:00Z",
-   "url": "https://github.com/itsoumya-d/llm-control-plane"
+   "name": "zeroq",
+   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
+   "pushed_at": "2026-12-07T05:19:43Z",
+   "url": "https://github.com/itsoumya-d/zeroq"
   },
   {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-06T13:24:13Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "HEROS-RL",
+   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
+   "pushed_at": "2026-12-07T04:59:45Z",
+   "url": "https://github.com/itsoumya-d/HEROS-RL"
   },
   {
-   "name": "peervault",
-   "description": "Zero-server WebRTC DataChannel E2EE file transfer protocol",
-   "pushed_at": "2026-12-06T12:43:55Z",
-   "url": "https://github.com/itsoumya-d/peervault"
+   "name": "aimer-pos-settlement",
+   "description": "TypeScript/React restaurant POS settlement: GST, split payments, refunds, fees, cash variance",
+   "pushed_at": "2026-12-07T04:37:11Z",
+   "url": "https://github.com/itsoumya-d/aimer-pos-settlement"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4532,
+  "total": 4549,
   "label": "contributions in the last year",
   "stats": [
    [
-    "197",
+    "198",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "60d",
+    "61d",
     "current streak"
    ]
   ]
@@ -630,7 +630,7 @@
     "show me one",
     "standout"
    ],
-   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 5 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
+   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 7 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
   },
   {
    "id": "now",
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 6 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 6 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 6 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 6 Dec 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 6 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 7 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 7 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 7 Dec 2026\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 7 Dec 2026\n- **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts. \u00b7 pushed 7 Dec 2026"
   },
   {
    "id": "quality",
@@ -807,7 +807,7 @@
     "experiment",
     "reflexion"
    ],
-   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 5 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
+   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 7 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
   },
   {
    "id": "lens:performance",
