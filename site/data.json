@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-08",
+ "synced": "2026-12-09",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping aeo_geo \u00b7 pushed 8 Dec",
+  "shipping intercoll-repayment-ops \u00b7 pushed 9 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -457,7 +457,7 @@
     "OPC UA"
    ],
    "url": "https://github.com/itsoumya-d/factory-monitor",
-   "pushed_at": "2026-12-02T12:59:14Z",
+   "pushed_at": "2026-12-09T03:52:46Z",
    "stars": 0,
    "language": "Rust",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
+   "name": "intercoll-repayment-ops",
+   "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
+   "pushed_at": "2026-12-09T05:44:41Z",
+   "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
+  },
+  {
+   "name": "industrial-telemetry-sentinel",
+   "description": "Operational technology (OT) time-series telemetry quality validator, hysteresis alarm suppression, and OEE downtime analytics engine.",
+   "pushed_at": "2026-12-09T05:14:52Z",
+   "url": "https://github.com/itsoumya-d/industrial-telemetry-sentinel"
+  },
+  {
    "name": "aeo_geo",
    "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
-   "pushed_at": "2026-12-08T18:36:06Z",
+   "pushed_at": "2026-12-09T04:59:49Z",
    "url": "https://github.com/itsoumya-d/aeo_geo"
   },
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-08T17:52:04Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
+   "name": "gcp-workspace-identity-governor",
+   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
+   "pushed_at": "2026-12-09T04:44:04Z",
+   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
   },
   {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-08T17:40:31Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+   "name": "flux-social",
+   "description": "Next.js 16, React 19, and Supabase social publishing platform with Clerk auth, Stripe billing, and fail-closed post review dispatch.",
+   "pushed_at": "2026-12-09T04:20:34Z",
+   "url": "https://github.com/itsoumya-d/flux-social"
   },
   {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-08T17:30:08Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
-  },
-  {
-   "name": "llm-control-plane",
-   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-08T17:23:54Z",
-   "url": "https://github.com/itsoumya-d/llm-control-plane"
-  },
-  {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-08T15:28:13Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "ghostsearch",
+   "description": "Client-side full-text and multimodal document retrieval engine",
+   "pushed_at": "2026-12-09T04:16:22Z",
+   "url": "https://github.com/itsoumya-d/ghostsearch"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4648,
+  "total": 4683,
   "label": "contributions in the last year",
   "stats": [
    [
-    "199",
+    "200",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "62d",
+    "63d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 8 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 8 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 8 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 8 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 8 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 9 Dec 2026\n- **[industrial-telemetry-sentinel](https://github.com/itsoumya-d/industrial-telemetry-sentinel)**: Operational technology (OT) time-series telemetry quality validator, hysteresis alarm suppression, and OEE downtime analytics engine. \u00b7 pushed 9 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 9 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 9 Dec 2026\n- **[flux-social](https://github.com/itsoumya-d/flux-social)**: Next.js 16, React 19, and Supabase social publishing platform with Clerk auth, Stripe billing, and fail-closed post review dispatch. \u00b7 pushed 9 Dec 2026"
   },
   {
    "id": "quality",
@@ -846,7 +846,7 @@
     "erp",
     "api"
    ],
-   "md": "**Backend, payments & integration**: Correctness-first services: idempotency, ledgers, outbox patterns and industrial integrations.\n\n1. **[go-ledger](https://github.com/itsoumya-d/go-ledger)**: A payment service that cannot double-charge: idempotent requests and a double-entry ledger that always balances.  \n  `go test -race \u00b7 capture-once under concurrency` \u00b7 CI passing \u00b7 last push 24 Nov 2026 \u00b7 [live demo](https://itsoumya-d.github.io/go-ledger/)\n2. **[Factory Monitor](https://github.com/itsoumya-d/factory-monitor)**: Software that watches factory machines and cameras in real time and plugs into ERP/MES systems.  \n  `13-crate Rust workspace \u00b7 434 tests \u00b7 7/7 CI jobs` \u00b7 CI passing \u00b7 last push 2 Dec 2026\n3. **[AutoPilot FDE](https://github.com/itsoumya-d/autopilot-fde)**: Finds repetitive work in a company's emails and tickets, then drafts automations for it (prototype).  \n  `Doc-extraction eval harness \u00b7 Python 3.12\u20133.14 CI` \u00b7 CI passing \u00b7 last push 21 Nov 2026"
+   "md": "**Backend, payments & integration**: Correctness-first services: idempotency, ledgers, outbox patterns and industrial integrations.\n\n1. **[go-ledger](https://github.com/itsoumya-d/go-ledger)**: A payment service that cannot double-charge: idempotent requests and a double-entry ledger that always balances.  \n  `go test -race \u00b7 capture-once under concurrency` \u00b7 CI passing \u00b7 last push 24 Nov 2026 \u00b7 [live demo](https://itsoumya-d.github.io/go-ledger/)\n2. **[Factory Monitor](https://github.com/itsoumya-d/factory-monitor)**: Software that watches factory machines and cameras in real time and plugs into ERP/MES systems.  \n  `13-crate Rust workspace \u00b7 434 tests \u00b7 7/7 CI jobs` \u00b7 CI passing \u00b7 last push 9 Dec 2026\n3. **[AutoPilot FDE](https://github.com/itsoumya-d/autopilot-fde)**: Finds repetitive work in a company's emails and tickets, then drafts automations for it (prototype).  \n  `Doc-extraction eval harness \u00b7 Python 3.12\u20133.14 CI` \u00b7 CI passing \u00b7 last push 21 Nov 2026"
   }
  ],
  "repo_names": [
