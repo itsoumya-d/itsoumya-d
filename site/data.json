@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-09",
+ "synced": "2026-12-10",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping endpoint-failover-guard \u00b7 pushed 9 Dec",
+  "shipping survey-analytics-privacy-runtime \u00b7 pushed 10 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-09T19:36:56Z",
+   "pushed_at": "2026-12-10T07:46:21Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "endpoint-failover-guard",
-   "description": "Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor.",
-   "pushed_at": "2026-12-09T20:19:56Z",
-   "url": "https://github.com/itsoumya-d/endpoint-failover-guard"
-  },
-  {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-09T20:14:05Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
-  },
-  {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-09T19:58:54Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
-  },
-  {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-09T19:47:39Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
+   "name": "survey-analytics-privacy-runtime",
+   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
+   "pushed_at": "2026-12-10T08:25:05Z",
+   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
   },
   {
    "name": "llm-control-plane",
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-09T19:36:56Z",
+   "pushed_at": "2026-12-10T07:46:21Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
   },
   {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-09T17:53:12Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "cloud-workspace-preflight",
+   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
+   "pushed_at": "2026-12-10T07:45:10Z",
+   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+  },
+  {
+   "name": "govpass",
+   "description": "Government forms navigator and auto-fill assistant (React Native + Expo)",
+   "pushed_at": "2026-12-10T07:12:45Z",
+   "url": "https://github.com/itsoumya-d/govpass"
+  },
+  {
+   "name": "motion-mcp",
+   "description": "Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation.",
+   "pushed_at": "2026-12-10T05:09:39Z",
+   "url": "https://github.com/itsoumya-d/motion-mcp"
+  },
+  {
+   "name": "EcoSphere",
+   "description": "Carbon footprint tracking and sustainability gamification mobile app built with Flutter and Firebase",
+   "pushed_at": "2026-12-10T05:08:23Z",
+   "url": "https://github.com/itsoumya-d/EcoSphere"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4708,
+  "total": 4729,
   "label": "contributions in the last year",
   "stats": [
    [
-    "200",
+    "201",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "63d",
+    "64d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[endpoint-failover-guard](https://github.com/itsoumya-d/endpoint-failover-guard)**: Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor. \u00b7 pushed 9 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 9 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 9 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 9 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 9 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 10 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 10 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 10 Dec 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 10 Dec 2026\n- **[motion-mcp](https://github.com/itsoumya-d/motion-mcp)**: Production-grade Model Context Protocol (MCP) server for codebase-aware motion graphics and generative animation. \u00b7 pushed 10 Dec 2026"
   },
   {
    "id": "quality",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 9 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 10 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
