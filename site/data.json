@@ -192,7 +192,7 @@
  },
  "kpis": [
   [
-   "254",
+   "255",
    "public repos"
   ],
   [
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping zeroq \u00b7 pushed 11 Dec",
+  "shipping survey-analytics-privacy-runtime \u00b7 pushed 11 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "zeroq",
-   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
-   "pushed_at": "2026-12-11T03:19:41Z",
-   "url": "https://github.com/itsoumya-d/zeroq"
-  },
-  {
-   "name": "document-control-api",
-   "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
-   "pushed_at": "2026-12-11T02:49:14Z",
-   "url": "https://github.com/itsoumya-d/document-control-api"
-  },
-  {
-   "name": "edgeinfer",
-   "description": "Client-side WebGPU/WASM ONNX inference and Matryoshka embedding engine",
-   "pushed_at": "2026-12-11T02:32:39Z",
-   "url": "https://github.com/itsoumya-d/edgeinfer"
-  },
-  {
-   "name": "industrial-telemetry-sentinel",
-   "description": "Operational technology (OT) time-series telemetry quality validator, hysteresis alarm suppression, and OEE downtime analytics engine.",
-   "pushed_at": "2026-12-11T01:58:51Z",
-   "url": "https://github.com/itsoumya-d/industrial-telemetry-sentinel"
+   "name": "survey-analytics-privacy-runtime",
+   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
+   "pushed_at": "2026-12-11T20:48:36Z",
+   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
   },
   {
    "name": "database-operations-sentinel",
    "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-11T01:16:48Z",
+   "pushed_at": "2026-12-11T18:10:57Z",
    "url": "https://github.com/itsoumya-d/database-operations-sentinel"
   },
   {
-   "name": "ghostsearch",
-   "description": "Client-side full-text and multimodal document retrieval engine",
-   "pushed_at": "2026-12-11T01:03:03Z",
-   "url": "https://github.com/itsoumya-d/ghostsearch"
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-11T14:49:39Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+  },
+  {
+   "name": "agent-runtime-reliability",
+   "description": "Reliability guardrails, circuit breakers, and telemetry for model-backed agents and MCP servers",
+   "pushed_at": "2026-12-11T09:36:35Z",
+   "url": "https://github.com/itsoumya-d/agent-runtime-reliability"
+  },
+  {
+   "name": "auction-reliability",
+   "description": "Marketplace reliability: outage drills, FinOps anomalies, refund SLO \u2014 TypeScript/Node, K8s, Prometheus",
+   "pushed_at": "2026-12-11T09:33:05Z",
+   "url": "https://github.com/itsoumya-d/auction-reliability"
+  },
+  {
+   "name": "dotnet-enterprise-api",
+   "description": "ASP.NET Core orders API: C#, REST, OpenAPI/Swagger, EF Core, validation and integration tests",
+   "pushed_at": "2026-12-11T09:21:28Z",
+   "url": "https://github.com/itsoumya-d/dotnet-enterprise-api"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 4779,
+  "total": 4819,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 11 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 11 Dec 2026\n- **[edgeinfer](https://github.com/itsoumya-d/edgeinfer)**: Client-side WebGPU/WASM ONNX inference and Matryoshka embedding engine \u00b7 pushed 11 Dec 2026\n- **[industrial-telemetry-sentinel](https://github.com/itsoumya-d/industrial-telemetry-sentinel)**: Operational technology (OT) time-series telemetry quality validator, hysteresis alarm suppression, and OEE downtime analytics engine. \u00b7 pushed 11 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 11 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 11 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 11 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 11 Dec 2026\n- **[agent-runtime-reliability](https://github.com/itsoumya-d/agent-runtime-reliability)**: Reliability guardrails, circuit breakers, and telemetry for model-backed agents and MCP servers \u00b7 pushed 11 Dec 2026\n- **[auction-reliability](https://github.com/itsoumya-d/auction-reliability)**: Marketplace reliability: outage drills, FinOps anomalies, refund SLO \u2014 TypeScript/Node, K8s, Prometheus \u00b7 pushed 11 Dec 2026"
   },
   {
    "id": "quality",
@@ -851,6 +851,7 @@
  ],
  "repo_names": [
   "Anthropic-PerfBench",
+  "CalmFeed",
   "ContentForge-AI",
   "EcoSphere",
   "GraphRAG-CodeAudit",
