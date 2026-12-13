@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-12",
+ "synced": "2026-12-13",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -192,7 +192,7 @@
  },
  "kpis": [
   [
-   "255",
+   "256",
    "public repos"
   ],
   [
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping k8s-runtime-admission-guard \u00b7 pushed 12 Dec",
+  "shipping aeo_geo \u00b7 pushed 12 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-12T03:31:19Z",
+   "pushed_at": "2026-12-12T21:13:06Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,50 +500,50 @@
  ],
  "recent": [
   {
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-12T22:18:17Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
+  },
+  {
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-12T21:47:35Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
+  },
+  {
    "name": "k8s-runtime-admission-guard",
    "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-12T10:32:45Z",
+   "pushed_at": "2026-12-12T21:35:17Z",
    "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
-   "name": "zeroq",
-   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
-   "pushed_at": "2026-12-12T04:01:07Z",
-   "url": "https://github.com/itsoumya-d/zeroq"
-  },
-  {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-12T03:51:19Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
-  },
-  {
-   "name": "embedded-sensor-core",
-   "description": "C99 embedded sensor core: ring buffer, calibration, CRC-16, packet framing, low-power states, tests",
-   "pushed_at": "2026-12-12T03:38:14Z",
-   "url": "https://github.com/itsoumya-d/embedded-sensor-core"
+   "name": "bitwarden-desktop-vault-ipc",
+   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
+   "pushed_at": "2026-12-12T21:23:15Z",
+   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
   },
   {
    "name": "llm-control-plane",
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-12T03:31:19Z",
+   "pushed_at": "2026-12-12T21:13:06Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
   },
   {
-   "name": "HEROS-RL",
-   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
-   "pushed_at": "2026-12-12T03:06:33Z",
-   "url": "https://github.com/itsoumya-d/HEROS-RL"
+   "name": "survey-analytics-privacy-runtime",
+   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
+   "pushed_at": "2026-12-12T19:36:16Z",
+   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
   }
  ],
  "languages": [
   [
    "Python",
-   48
+   47
   ],
   [
    "TypeScript",
-   25
+   26
   ],
   [
    "Go",
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 4849,
+  "total": 4854,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 12 Dec 2026\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 12 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 12 Dec 2026\n- **[embedded-sensor-core](https://github.com/itsoumya-d/embedded-sensor-core)**: C99 embedded sensor core: ring buffer, calibration, CRC-16, packet framing, low-power states, tests \u00b7 pushed 12 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 12 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 12 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 12 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 12 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 12 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 12 Dec 2026"
   },
   {
    "id": "quality",
@@ -722,7 +722,7 @@
     "tools",
     "know"
    ],
-   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 48%, TypeScript 25%, Go 5%, JavaScript 4%, C# 4%, HTML 2%."
+   "md": "- **Applied AI & agents**: LangGraph, MCP, Claude, Gemini, OpenAI, tool calling, structured outputs, retrieval, evals, Transformers\n- **Full-stack & real-time**: TypeScript, Next.js, React, Python/FastAPI, Node.js, SSE, WebSockets, PostgreSQL, Supabase, Redis\n- **Mobile**: Flutter, Dart, React Native, Expo, HealthKit, Health Connect, App Store Connect, Play Console\n- **Systems & performance**: Rust, Go, C (ARM NEON), WebGPU/WGSL, WASM, WebRTC, WebCrypto\n- **.NET & integration**: C#, .NET 10, ASP.NET Core, EF Core, SQL Server, webhooks, HMAC, idempotency, outbox\n- **Delivery**: Docker, GitHub Actions, Azure Container Apps, Bicep, Linux, threat modeling\n\nPrimary language across my repos (live): Python 47%, TypeScript 26%, Go 5%, JavaScript 4%, C# 4%, HTML 2%."
   },
   {
    "id": "apps",
@@ -976,6 +976,7 @@
   "greybox-codebase-single-file",
   "hb-m365-onboarding",
   "henryschein-dental-practice",
+  "hiring-ops-sentinel",
   "hostshift",
   "iam-directory-federation-guard",
   "identity-access-diagnostic-engine",
