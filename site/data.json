@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-13",
+ "synced": "2026-12-14",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping database-operations-sentinel \u00b7 pushed 13 Dec",
+  "shipping dbt-data-vault-warehouse-orchestrator \u00b7 pushed 14 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-13T10:57:05Z",
+   "pushed_at": "2026-12-13T23:31:51Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-13T15:59:17Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
+   "name": "dbt-data-vault-warehouse-orchestrator",
+   "description": "Data Vault 2.0 and dbt-compatible warehouse pipeline transformation engine",
+   "pushed_at": "2026-12-14T02:16:25Z",
+   "url": "https://github.com/itsoumya-d/dbt-data-vault-warehouse-orchestrator"
   },
   {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-12-13T13:06:44Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-14T02:11:04Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
+  },
+  {
+   "name": "zeroq",
+   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
+   "pushed_at": "2026-12-14T01:09:52Z",
+   "url": "https://github.com/itsoumya-d/zeroq"
+  },
+  {
+   "name": "database-operations-sentinel",
+   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
+   "pushed_at": "2026-12-14T00:22:15Z",
+   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
   },
   {
    "name": "cloud-workspace-preflight",
    "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
-   "pushed_at": "2026-12-13T12:57:06Z",
+   "pushed_at": "2026-12-13T23:41:11Z",
    "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
   },
   {
-   "name": "gcp-workspace-identity-governor",
-   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
-   "pushed_at": "2026-12-13T12:56:41Z",
-   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
-  },
-  {
-   "name": "govpass",
-   "description": "Government forms navigator and auto-fill assistant (React Native + Expo)",
-   "pushed_at": "2026-12-13T12:32:16Z",
-   "url": "https://github.com/itsoumya-d/govpass"
-  },
-  {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-13T12:01:24Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "llm-control-plane",
+   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
+   "pushed_at": "2026-12-13T23:31:51Z",
+   "url": "https://github.com/itsoumya-d/llm-control-plane"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 4871,
+  "total": 4892,
   "label": "contributions in the last year",
   "stats": [
    [
-    "204",
+    "205",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "67d",
+    "68d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 13 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 13 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 13 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 13 Dec 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 13 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[dbt-data-vault-warehouse-orchestrator](https://github.com/itsoumya-d/dbt-data-vault-warehouse-orchestrator)**: Data Vault 2.0 and dbt-compatible warehouse pipeline transformation engine \u00b7 pushed 14 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 14 Dec 2026\n- **[zeroq](https://github.com/itsoumya-d/zeroq)**: \ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS. \u00b7 pushed 14 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 14 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 13 Dec 2026"
   },
   {
    "id": "quality",
