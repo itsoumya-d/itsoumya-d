@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping cloud-workspace-preflight \u00b7 pushed 17 Dec",
+  "shipping database-operations-sentinel \u00b7 pushed 17 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,6 +500,18 @@
  ],
  "recent": [
   {
+   "name": "database-operations-sentinel",
+   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
+   "pushed_at": "2026-12-17T08:27:14Z",
+   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
+  },
+  {
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-17T05:37:11Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+  },
+  {
    "name": "cloud-workspace-preflight",
    "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
    "pushed_at": "2026-12-17T02:12:33Z",
@@ -522,18 +534,6 @@
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
    "pushed_at": "2026-12-17T01:33:55Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
-  },
-  {
-   "name": "flux-social",
-   "description": "Next.js 16, React 19, and Supabase social publishing platform with Clerk auth, Stripe billing, and fail-closed post review dispatch.",
-   "pushed_at": "2026-12-17T01:23:39Z",
-   "url": "https://github.com/itsoumya-d/flux-social"
-  },
-  {
-   "name": "govpass",
-   "description": "Government forms navigator and auto-fill assistant (React Native + Expo)",
-   "pushed_at": "2026-12-16T23:59:00Z",
-   "url": "https://github.com/itsoumya-d/govpass"
   }
  ],
  "languages": [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 17 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 17 Dec 2026\n- **[endpoint-failover-guard](https://github.com/itsoumya-d/endpoint-failover-guard)**: Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor. \u00b7 pushed 17 Dec 2026\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 17 Dec 2026\n- **[flux-social](https://github.com/itsoumya-d/flux-social)**: Next.js 16, React 19, and Supabase social publishing platform with Clerk auth, Stripe billing, and fail-closed post review dispatch. \u00b7 pushed 17 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 17 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 17 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 17 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 17 Dec 2026\n- **[endpoint-failover-guard](https://github.com/itsoumya-d/endpoint-failover-guard)**: Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor. \u00b7 pushed 17 Dec 2026"
   },
   {
    "id": "quality",
