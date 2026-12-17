@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping database-operations-sentinel \u00b7 pushed 17 Dec",
+  "shipping aeo_geo \u00b7 pushed 17 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-17T01:33:55Z",
+   "pushed_at": "2026-12-17T12:01:41Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,39 +500,39 @@
  ],
  "recent": [
   {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-17T08:27:14Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-17T13:13:44Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
   },
   {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-12-17T05:37:11Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-17T12:38:03Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
   },
   {
-   "name": "cloud-workspace-preflight",
-   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
-   "pushed_at": "2026-12-17T02:12:33Z",
-   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+   "name": "k8s-runtime-admission-guard",
+   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
+   "pushed_at": "2026-12-17T12:23:42Z",
+   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
-   "name": "document-control-api",
-   "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
-   "pushed_at": "2026-12-17T01:46:34Z",
-   "url": "https://github.com/itsoumya-d/document-control-api"
+   "name": "bitwarden-desktop-vault-ipc",
+   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
+   "pushed_at": "2026-12-17T12:11:25Z",
+   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
   },
   {
-   "name": "endpoint-failover-guard",
-   "description": "Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor.",
-   "pushed_at": "2026-12-17T01:35:19Z",
-   "url": "https://github.com/itsoumya-d/endpoint-failover-guard"
+   "name": "hiring-ops-sentinel",
+   "description": "Classifies AI matching and chat readings from hiring platforms as fresh, silent, late, or garbage in front of a Java bounded ingest queue.",
+   "pushed_at": "2026-12-17T12:08:04Z",
+   "url": "https://github.com/itsoumya-d/hiring-ops-sentinel"
   },
   {
    "name": "llm-control-plane",
    "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-17T01:33:55Z",
+   "pushed_at": "2026-12-17T12:01:41Z",
    "url": "https://github.com/itsoumya-d/llm-control-plane"
   }
  ],
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 17 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 17 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 17 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 17 Dec 2026\n- **[endpoint-failover-guard](https://github.com/itsoumya-d/endpoint-failover-guard)**: Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor. \u00b7 pushed 17 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 17 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 17 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 17 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 17 Dec 2026\n- **[hiring-ops-sentinel](https://github.com/itsoumya-d/hiring-ops-sentinel)**: Classifies AI matching and chat readings from hiring platforms as fresh, silent, late, or garbage in front of a Java bounded ingest queue. \u00b7 pushed 17 Dec 2026"
   },
   {
    "id": "quality",
