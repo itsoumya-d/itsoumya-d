@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping HEROS-RL \u00b7 pushed 18 Dec",
+  "shipping broadcast-control-service \u00b7 pushed 18 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -474,7 +474,7 @@
     "LangGraph"
    ],
    "url": "https://github.com/itsoumya-d/autopilot-fde",
-   "pushed_at": "2026-12-16T02:28:01Z",
+   "pushed_at": "2026-12-18T03:26:09Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "HEROS-RL",
-   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
-   "pushed_at": "2026-12-18T00:19:35Z",
-   "url": "https://github.com/itsoumya-d/HEROS-RL"
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-18T04:59:53Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
   },
   {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-18T00:12:17Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
+   "name": "k8s-runtime-admission-guard",
+   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
+   "pushed_at": "2026-12-18T04:38:05Z",
+   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-17T23:58:39Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
+   "name": "govpass",
+   "description": "Government forms navigator and auto-fill assistant (React Native + Expo)",
+   "pushed_at": "2026-12-18T04:36:12Z",
+   "url": "https://github.com/itsoumya-d/govpass"
   },
   {
-   "name": "cloud-workspace-preflight",
-   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
-   "pushed_at": "2026-12-17T23:31:29Z",
-   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+   "name": "commerce-erp-sync",
+   "description": "Ecommerce-to-ERP synchronization reference: products, orders, inventory, reconciliation, dead letters and audit.",
+   "pushed_at": "2026-12-18T04:06:05Z",
+   "url": "https://github.com/itsoumya-d/commerce-erp-sync"
   },
   {
-   "name": "surface-karya",
-   "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
-   "pushed_at": "2026-12-17T23:11:15Z",
-   "url": "https://github.com/itsoumya-d/surface-karya"
+   "name": "autopilot-fde",
+   "description": "Local-first workflow discovery, automation review, and human-approved operational execution prototype in FastAPI, Next.js, and SQLite.",
+   "pushed_at": "2026-12-18T03:26:09Z",
+   "url": "https://github.com/itsoumya-d/autopilot-fde"
   },
   {
-   "name": "aeo_geo",
-   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
-   "pushed_at": "2026-12-17T13:13:44Z",
-   "url": "https://github.com/itsoumya-d/aeo_geo"
+   "name": "entity-embed-eval",
+   "description": "Deterministic multimodal entity representation and offline embedding evaluation engine in Python.",
+   "pushed_at": "2026-12-18T00:40:43Z",
+   "url": "https://github.com/itsoumya-d/entity-embed-eval"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 5025,
+  "total": 5036,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts. \u00b7 pushed 18 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 18 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 17 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 17 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 17 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 18 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 18 Dec 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 18 Dec 2026\n- **[commerce-erp-sync](https://github.com/itsoumya-d/commerce-erp-sync)**: Ecommerce-to-ERP synchronization reference: products, orders, inventory, reconciliation, dead letters and audit. \u00b7 pushed 18 Dec 2026\n- **[autopilot-fde](https://github.com/itsoumya-d/autopilot-fde)**: Local-first workflow discovery, automation review, and human-approved operational execution prototype in FastAPI, Next.js, and SQLite. \u00b7 pushed 18 Dec 2026"
   },
   {
    "id": "quality",
@@ -846,7 +846,7 @@
     "erp",
     "api"
    ],
-   "md": "**Backend, payments & integration**: Correctness-first services: idempotency, ledgers, outbox patterns and industrial integrations.\n\n1. **[go-ledger](https://github.com/itsoumya-d/go-ledger)**: A payment service that cannot double-charge: idempotent requests and a double-entry ledger that always balances.  \n  `go test -race \u00b7 capture-once under concurrency` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://itsoumya-d.github.io/go-ledger/)\n2. **[Factory Monitor](https://github.com/itsoumya-d/factory-monitor)**: Software that watches factory machines and cameras in real time and plugs into ERP/MES systems.  \n  `13-crate Rust workspace \u00b7 434 tests \u00b7 7/7 CI jobs` \u00b7 CI passing \u00b7 last push 16 Dec 2026\n3. **[AutoPilot FDE](https://github.com/itsoumya-d/autopilot-fde)**: Finds repetitive work in a company's emails and tickets, then drafts automations for it (prototype).  \n  `Doc-extraction eval harness \u00b7 Python 3.12\u20133.14 CI` \u00b7 CI passing \u00b7 last push 16 Dec 2026"
+   "md": "**Backend, payments & integration**: Correctness-first services: idempotency, ledgers, outbox patterns and industrial integrations.\n\n1. **[go-ledger](https://github.com/itsoumya-d/go-ledger)**: A payment service that cannot double-charge: idempotent requests and a double-entry ledger that always balances.  \n  `go test -race \u00b7 capture-once under concurrency` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://itsoumya-d.github.io/go-ledger/)\n2. **[Factory Monitor](https://github.com/itsoumya-d/factory-monitor)**: Software that watches factory machines and cameras in real time and plugs into ERP/MES systems.  \n  `13-crate Rust workspace \u00b7 434 tests \u00b7 7/7 CI jobs` \u00b7 CI passing \u00b7 last push 16 Dec 2026\n3. **[AutoPilot FDE](https://github.com/itsoumya-d/autopilot-fde)**: Finds repetitive work in a company's emails and tickets, then drafts automations for it (prototype).  \n  `Doc-extraction eval harness \u00b7 Python 3.12\u20133.14 CI` \u00b7 CI passing \u00b7 last push 18 Dec 2026"
   }
  ],
  "repo_names": [
