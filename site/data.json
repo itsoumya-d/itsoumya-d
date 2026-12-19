@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping card-spend-control-guard \u00b7 pushed 19 Dec",
+  "shipping cloud-security-posture \u00b7 pushed 19 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,6 +500,12 @@
  ],
  "recent": [
   {
+   "name": "cloud-security-posture",
+   "description": "Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit.",
+   "pushed_at": "2026-12-19T16:42:47Z",
+   "url": "https://github.com/itsoumya-d/cloud-security-posture"
+  },
+  {
    "name": "card-spend-control-guard",
    "description": "Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs.",
    "pushed_at": "2026-12-19T13:21:44Z",
@@ -528,12 +534,6 @@
    "description": "Automated document parsing, structured content analysis, and generation pipeline.",
    "pushed_at": "2026-12-19T11:51:15Z",
    "url": "https://github.com/itsoumya-d/ContentForge-AI"
-  },
-  {
-   "name": "endpoint-failover-guard",
-   "description": "Deterministic Go multi-endpoint failover selector, replay deduplication guard, and data-driven country operational compliance auditor.",
-   "pushed_at": "2026-12-19T11:45:20Z",
-   "url": "https://github.com/itsoumya-d/endpoint-failover-guard"
   }
  ],
  "languages": [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[card-spend-control-guard](https://github.com/itsoumya-d/card-spend-control-guard)**: Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs. \u00b7 pushed 19 Dec 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 19 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 19 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 19 Dec 2026\n- **[ContentForge-AI](https://github.com/itsoumya-d/ContentForge-AI)**: Automated document parsing, structured content analysis, and generation pipeline. \u00b7 pushed 19 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[cloud-security-posture](https://github.com/itsoumya-d/cloud-security-posture)**: Cloud security posture service: accounts, resource snapshots, CIS-style checks, findings, remediation and audit. \u00b7 pushed 19 Dec 2026\n- **[card-spend-control-guard](https://github.com/itsoumya-d/card-spend-control-guard)**: Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs. \u00b7 pushed 19 Dec 2026\n- **[govpass](https://github.com/itsoumya-d/govpass)**: Government forms navigator and auto-fill assistant (React Native + Expo) \u00b7 pushed 19 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 19 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 19 Dec 2026"
   },
   {
    "id": "quality",
