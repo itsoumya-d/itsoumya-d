@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping aeo_geo \u00b7 pushed 22 Dec",
+  "shipping railway-container-orchestrator \u00b7 pushed 22 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,6 +500,12 @@
  ],
  "recent": [
   {
+   "name": "railway-container-orchestrator",
+   "description": "TypeScript GraphQL container orchestrator with deployment doctor",
+   "pushed_at": "2026-12-22T17:14:29Z",
+   "url": "https://github.com/itsoumya-d/railway-container-orchestrator"
+  },
+  {
    "name": "aeo_geo",
    "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
    "pushed_at": "2026-12-22T14:09:25Z",
@@ -528,12 +534,6 @@
    "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
    "pushed_at": "2026-12-22T13:16:57Z",
    "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
-  },
-  {
-   "name": "dotnet-enterprise-api",
-   "description": "ASP.NET Core orders API: C#, REST, OpenAPI/Swagger, EF Core, validation and integration tests",
-   "pushed_at": "2026-12-22T13:11:12Z",
-   "url": "https://github.com/itsoumya-d/dotnet-enterprise-api"
   }
  ],
  "languages": [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 22 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 22 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 22 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 22 Dec 2026\n- **[bitwarden-desktop-vault-ipc](https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc)**: TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit \u00b7 pushed 22 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[railway-container-orchestrator](https://github.com/itsoumya-d/railway-container-orchestrator)**: TypeScript GraphQL container orchestrator with deployment doctor \u00b7 pushed 22 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 22 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 22 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 22 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 22 Dec 2026"
   },
   {
    "id": "quality",
