@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping llm-control-plane \u00b7 pushed 23 Dec",
+  "shipping aeo_geo \u00b7 pushed 23 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-23T09:30:50Z",
+   "pushed_at": "2026-12-23T12:50:37Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -457,7 +457,7 @@
     "OPC UA"
    ],
    "url": "https://github.com/itsoumya-d/factory-monitor",
-   "pushed_at": "2026-12-23T08:58:34Z",
+   "pushed_at": "2026-12-23T12:59:59Z",
    "stars": 0,
    "language": "Rust",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "llm-control-plane",
-   "description": "Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability",
-   "pushed_at": "2026-12-23T09:30:50Z",
-   "url": "https://github.com/itsoumya-d/llm-control-plane"
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-23T13:55:01Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
   },
   {
-   "name": "factory-monitor",
-   "description": "Self-correcting multimodal monitoring engine fusing RTSP CCTV video and Wi-Fi CSI radio signals with human-in-the-loop RL feedback.",
-   "pushed_at": "2026-12-23T08:58:34Z",
-   "url": "https://github.com/itsoumya-d/factory-monitor"
-  },
-  {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-23T08:47:18Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
-  },
-  {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-12-23T05:47:39Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-23T13:20:11Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
   },
   {
    "name": "intercoll-repayment-ops",
    "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
-   "pushed_at": "2026-12-23T04:50:56Z",
+   "pushed_at": "2026-12-23T13:16:41Z",
    "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
   },
   {
-   "name": "cloud-workspace-preflight",
-   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
-   "pushed_at": "2026-12-23T04:25:36Z",
-   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+   "name": "k8s-runtime-admission-guard",
+   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
+   "pushed_at": "2026-12-23T13:07:25Z",
+   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+  },
+  {
+   "name": "gcp-workspace-identity-governor",
+   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
+   "pushed_at": "2026-12-23T13:02:30Z",
+   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
+  },
+  {
+   "name": "factory-monitor",
+   "description": "Self-correcting multimodal monitoring engine fusing RTSP CCTV video and Wi-Fi CSI radio signals with human-in-the-loop RL feedback.",
+   "pushed_at": "2026-12-23T12:59:59Z",
+   "url": "https://github.com/itsoumya-d/factory-monitor"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 5335,
+  "total": 5336,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[llm-control-plane](https://github.com/itsoumya-d/llm-control-plane)**: Provider-agnostic LLM gateway and evaluation control plane with audit-grade traceability \u00b7 pushed 23 Dec 2026\n- **[factory-monitor](https://github.com/itsoumya-d/factory-monitor)**: Self-correcting multimodal monitoring engine fusing RTSP CCTV video and Wi-Fi CSI radio signals with human-in-the-loop RL feedback. \u00b7 pushed 23 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 23 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 23 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 23 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 23 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 23 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 23 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 23 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 23 Dec 2026"
   },
   {
    "id": "quality",
