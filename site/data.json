@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping certiflow-ai \u00b7 pushed 25 Dec",
+  "shipping aeo_geo \u00b7 pushed 25 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-25T03:59:21Z",
+   "pushed_at": "2026-12-25T12:47:26Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-25T13:54:58Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
+  },
+  {
    "name": "certiflow-ai",
    "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-25T09:28:21Z",
+   "pushed_at": "2026-12-25T13:18:43Z",
    "url": "https://github.com/itsoumya-d/certiflow-ai"
-  },
-  {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-25T09:00:36Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
-  },
-  {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-25T06:01:15Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
    "name": "intercoll-repayment-ops",
    "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
-   "pushed_at": "2026-12-25T05:54:18Z",
+   "pushed_at": "2026-12-25T13:14:58Z",
    "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
   },
   {
-   "name": "entity-embed-eval",
-   "description": "Deterministic multimodal entity representation and offline embedding evaluation engine in Python.",
-   "pushed_at": "2026-12-25T05:51:49Z",
-   "url": "https://github.com/itsoumya-d/entity-embed-eval"
+   "name": "k8s-runtime-admission-guard",
+   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
+   "pushed_at": "2026-12-25T13:03:54Z",
+   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-12-25T05:41:22Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "gcp-workspace-identity-governor",
+   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
+   "pushed_at": "2026-12-25T13:00:00Z",
+   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
+  },
+  {
+   "name": "bitwarden-desktop-vault-ipc",
+   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
+   "pushed_at": "2026-12-25T12:53:50Z",
+   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
   }
  ],
  "languages": [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 25 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 25 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 25 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 25 Dec 2026\n- **[entity-embed-eval](https://github.com/itsoumya-d/entity-embed-eval)**: Deterministic multimodal entity representation and offline embedding evaluation engine in Python. \u00b7 pushed 25 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 25 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 25 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 25 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 25 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 25 Dec 2026"
   },
   {
    "id": "quality",
