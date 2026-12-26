@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping entity-embed-eval \u00b7 pushed 26 Dec",
+  "shipping aeo_geo \u00b7 pushed 26 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-25T12:47:26Z",
+   "pushed_at": "2026-12-26T12:03:53Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -333,7 +333,7 @@
    ],
    "demo": "https://huggingface.co/spaces/itssoumyad/heros-rl",
    "url": "https://github.com/itsoumya-d/HEROS-RL",
-   "pushed_at": "2026-12-26T04:24:19Z",
+   "pushed_at": "2026-12-26T11:02:53Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "entity-embed-eval",
-   "description": "Deterministic multimodal entity representation and offline embedding evaluation engine in Python.",
-   "pushed_at": "2026-12-26T09:43:10Z",
-   "url": "https://github.com/itsoumya-d/entity-embed-eval"
+   "name": "aeo_geo",
+   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
+   "pushed_at": "2026-12-26T13:14:03Z",
+   "url": "https://github.com/itsoumya-d/aeo_geo"
   },
   {
-   "name": "fieldlens__",
-   "description": "FieldLens - AI coaching app for tradespeople built with Expo React Native",
-   "pushed_at": "2026-12-26T09:01:02Z",
-   "url": "https://github.com/itsoumya-d/fieldlens__"
+   "name": "certiflow-ai",
+   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
+   "pushed_at": "2026-12-26T12:38:55Z",
+   "url": "https://github.com/itsoumya-d/certiflow-ai"
   },
   {
-   "name": "database-operations-sentinel",
-   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
-   "pushed_at": "2026-12-26T08:39:53Z",
-   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
-  },
-  {
-   "name": "broadcast-control-service",
-   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
-   "pushed_at": "2026-12-26T05:37:00Z",
-   "url": "https://github.com/itsoumya-d/broadcast-control-service"
+   "name": "intercoll-repayment-ops",
+   "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
+   "pushed_at": "2026-12-26T12:36:07Z",
+   "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
   },
   {
    "name": "k8s-runtime-admission-guard",
    "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-26T05:18:35Z",
+   "pushed_at": "2026-12-26T12:28:19Z",
    "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
   },
   {
-   "name": "HEROS-RL",
-   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
-   "pushed_at": "2026-12-26T04:24:19Z",
-   "url": "https://github.com/itsoumya-d/HEROS-RL"
+   "name": "gcp-workspace-identity-governor",
+   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
+   "pushed_at": "2026-12-26T12:23:00Z",
+   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
+  },
+  {
+   "name": "hostshift",
+   "description": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
+   "pushed_at": "2026-12-26T12:16:23Z",
+   "url": "https://github.com/itsoumya-d/hostshift"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 5385,
+  "total": 5397,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[entity-embed-eval](https://github.com/itsoumya-d/entity-embed-eval)**: Deterministic multimodal entity representation and offline embedding evaluation engine in Python. \u00b7 pushed 26 Dec 2026\n- **[fieldlens__](https://github.com/itsoumya-d/fieldlens__)**: FieldLens - AI coaching app for tradespeople built with Expo React Native \u00b7 pushed 26 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 26 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 26 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 26 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 26 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 26 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 26 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 26 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 26 Dec 2026"
   },
   {
    "id": "quality",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 25 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 26 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
