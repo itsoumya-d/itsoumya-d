@@ -333,7 +333,7 @@
    ],
    "demo": "https://huggingface.co/spaces/itssoumyad/heros-rl",
    "url": "https://github.com/itsoumya-d/HEROS-RL",
-   "pushed_at": "2026-12-25T04:09:16Z",
+   "pushed_at": "2026-12-26T04:24:19Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -502,38 +502,38 @@
   {
    "name": "entity-embed-eval",
    "description": "Deterministic multimodal entity representation and offline embedding evaluation engine in Python.",
-   "pushed_at": "2026-12-26T02:57:30Z",
+   "pushed_at": "2026-12-26T09:43:10Z",
    "url": "https://github.com/itsoumya-d/entity-embed-eval"
   },
   {
-   "name": "survey-analytics-privacy-runtime",
-   "description": "High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation",
-   "pushed_at": "2026-12-26T02:42:30Z",
-   "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
+   "name": "fieldlens__",
+   "description": "FieldLens - AI coaching app for tradespeople built with Expo React Native",
+   "pushed_at": "2026-12-26T09:01:02Z",
+   "url": "https://github.com/itsoumya-d/fieldlens__"
   },
   {
-   "name": "aeo_geo",
-   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
-   "pushed_at": "2026-12-25T13:54:58Z",
-   "url": "https://github.com/itsoumya-d/aeo_geo"
+   "name": "database-operations-sentinel",
+   "description": "High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server",
+   "pushed_at": "2026-12-26T08:39:53Z",
+   "url": "https://github.com/itsoumya-d/database-operations-sentinel"
   },
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-25T13:18:43Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
-  },
-  {
-   "name": "intercoll-repayment-ops",
-   "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
-   "pushed_at": "2026-12-25T13:14:58Z",
-   "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
+   "name": "broadcast-control-service",
+   "description": "Broadcast rundown/graphics control: preview, take, clear, payload updates, audit",
+   "pushed_at": "2026-12-26T05:37:00Z",
+   "url": "https://github.com/itsoumya-d/broadcast-control-service"
   },
   {
    "name": "k8s-runtime-admission-guard",
    "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-25T13:03:54Z",
+   "pushed_at": "2026-12-26T05:18:35Z",
    "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+  },
+  {
+   "name": "HEROS-RL",
+   "description": "Critic-free GRPO policy engine for zero-downtime PostgreSQL migrations, with deterministic forge rewards, a 500-case dataset, and TRL/Unsloth training scripts.",
+   "pushed_at": "2026-12-26T04:24:19Z",
+   "url": "https://github.com/itsoumya-d/HEROS-RL"
   }
  ],
  "languages": [
@@ -575,7 +575,7 @@
   "total": 16
  },
  "activity": {
-  "total": 5371,
+  "total": 5385,
   "label": "contributions in the last year",
   "stats": [
    [
@@ -630,7 +630,7 @@
     "show me one",
     "standout"
    ],
-   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 25 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
+   "md": "If you only open four things, open these:\n\n1. **[HEROS Firewall](https://github.com/itsoumya-d/HEROS-Firewall)**: A security guard between an AI agent and its tools that blocks dangerous calls before they run.  \n  `1,000 attack payloads blocked \u00b7 0 false positives \u00b7 p99 0.10 ms` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-firewall)\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 4 Nov 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 26 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n4. **CTrackAI**: AI calorie tracker: snap a photo of your meal, scan a barcode, and track macros, fasting and water.  \n  [App Store](https://apps.apple.com/in/app/ctrackai-free-calorie-tracker/id6758379785) \u00b7 [Google Play](https://play.google.com/store/apps/details?id=com.ctrackaiai.nutrition)"
   },
   {
    "id": "now",
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[entity-embed-eval](https://github.com/itsoumya-d/entity-embed-eval)**: Deterministic multimodal entity representation and offline embedding evaluation engine in Python. \u00b7 pushed 26 Dec 2026\n- **[survey-analytics-privacy-runtime](https://github.com/itsoumya-d/survey-analytics-privacy-runtime)**: High-throughput cohort aggregation engine with strict k-anonymity privacy protection and analytical query generation \u00b7 pushed 26 Dec 2026\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 25 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 25 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 25 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[entity-embed-eval](https://github.com/itsoumya-d/entity-embed-eval)**: Deterministic multimodal entity representation and offline embedding evaluation engine in Python. \u00b7 pushed 26 Dec 2026\n- **[fieldlens__](https://github.com/itsoumya-d/fieldlens__)**: FieldLens - AI coaching app for tradespeople built with Expo React Native \u00b7 pushed 26 Dec 2026\n- **[database-operations-sentinel](https://github.com/itsoumya-d/database-operations-sentinel)**: High-availability database operations, replication lag telemetry, and failover policy engine for PostgreSQL and SQL Server \u00b7 pushed 26 Dec 2026\n- **[broadcast-control-service](https://github.com/itsoumya-d/broadcast-control-service)**: Broadcast rundown/graphics control: preview, take, clear, payload updates, audit \u00b7 pushed 26 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 26 Dec 2026"
   },
   {
    "id": "quality",
@@ -807,7 +807,7 @@
     "experiment",
     "reflexion"
    ],
-   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 25 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
+   "md": "**ML / RL research**: Small, reproducible experiments that isolate one idea and measure it, with GPU-scale runs clearly marked as pending.\n\n1. **[HEROS-RL](https://github.com/itsoumya-d/HEROS-RL)**: Trains a language model to rewrite risky database migrations into safe, zero-downtime ones.  \n  `GRPO \u00b7 500-case dataset \u00b7 33 tests \u00b7 GPU runs pending` \u00b7 CI passing \u00b7 last push 26 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/heros-rl)\n2. **[Reflexion-SWE](https://github.com/itsoumya-d/Reflexion-SWE)**: A coding agent that learns from its own failed attempts, without retraining the model.  \n  `40 tests \u00b7 sandboxed Python/Rust execution` \u00b7 CI passing \u00b7 last push 31 Oct 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/reflexion-swe)\n3. **[RLVR Bias Probe](https://github.com/itsoumya-d/rlvr-bias-probe)**: An experiment showing why a popular RL training method quietly rewards longer answers, and how a fix removes it.  \n  `Length bias 0.50 \u2192 0.07 (300 groups, seed 42)` \u00b7 CI passing \u00b7 last push 9 Nov 2026"
   },
   {
    "id": "lens:performance",
