@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-28",
+ "synced": "2026-12-29",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping aeo_geo \u00b7 pushed 28 Dec",
+  "shipping mobile-sync-core \u00b7 pushed 29 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "aeo_geo",
-   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
-   "pushed_at": "2026-12-28T16:47:03Z",
-   "url": "https://github.com/itsoumya-d/aeo_geo"
+   "name": "mobile-sync-core",
+   "description": "Zero-dependency Rust core for deterministic offline sync and conflict resolution shared across iOS (Swift) and Android (Kotlin) apps.",
+   "pushed_at": "2026-12-29T00:53:59Z",
+   "url": "https://github.com/itsoumya-d/mobile-sync-core"
+  },
+  {
+   "name": "cloud-workspace-preflight",
+   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
+   "pushed_at": "2026-12-29T00:13:04Z",
+   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
+  },
+  {
+   "name": "document-control-api",
+   "description": "TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit",
+   "pushed_at": "2026-12-28T23:56:21Z",
+   "url": "https://github.com/itsoumya-d/document-control-api"
+  },
+  {
+   "name": "entity-embed-eval",
+   "description": "Deterministic multimodal entity representation and offline embedding evaluation engine in Python.",
+   "pushed_at": "2026-12-28T23:27:26Z",
+   "url": "https://github.com/itsoumya-d/entity-embed-eval"
   },
   {
    "name": "certiflow-ai",
    "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-28T15:52:12Z",
+   "pushed_at": "2026-12-28T23:10:33Z",
    "url": "https://github.com/itsoumya-d/certiflow-ai"
   },
   {
-   "name": "intercoll-repayment-ops",
-   "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
-   "pushed_at": "2026-12-28T15:47:58Z",
-   "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
-  },
-  {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-28T15:36:53Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
-  },
-  {
-   "name": "gcp-workspace-identity-governor",
-   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
-   "pushed_at": "2026-12-28T15:30:00Z",
-   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
-  },
-  {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-28T15:16:16Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
+   "name": "zeroq",
+   "description": "\ud83d\udce8 Serverless P2P message queue. Pub/sub + work queues. Replaces Kafka & AWS SQS.",
+   "pushed_at": "2026-12-28T23:07:14Z",
+   "url": "https://github.com/itsoumya-d/zeroq"
   }
  ],
  "languages": [
@@ -562,7 +562,7 @@
    2
   ],
   [
-   "Dart",
+   "Rust",
    2
   ],
   [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 5459,
+  "total": 5473,
   "label": "contributions in the last year",
   "stats": [
    [
-    "215",
+    "216",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "82d",
+    "83d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 28 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 28 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 28 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 28 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 28 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[mobile-sync-core](https://github.com/itsoumya-d/mobile-sync-core)**: Zero-dependency Rust core for deterministic offline sync and conflict resolution shared across iOS (Swift) and Android (Kotlin) apps. \u00b7 pushed 29 Dec 2026\n- **[cloud-workspace-preflight](https://github.com/itsoumya-d/cloud-workspace-preflight)**: Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes. \u00b7 pushed 29 Dec 2026\n- **[document-control-api](https://github.com/itsoumya-d/document-control-api)**: TypeScript/Node document control API: workspaces, versions, check-in/out, retention, search, audit \u00b7 pushed 28 Dec 2026\n- **[entity-embed-eval](https://github.com/itsoumya-d/entity-embed-eval)**: Deterministic multimodal entity representation and offline embedding evaluation engine in Python. \u00b7 pushed 28 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 28 Dec 2026"
   },
   {
    "id": "quality",
