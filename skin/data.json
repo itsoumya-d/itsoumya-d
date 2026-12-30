@@ -1,6 +1,6 @@
 {
  "answered": 0,
- "hash": "2eb4f8c35af5d9fb",
+ "hash": "ed652a3681118c31",
  "live": {
   "activity": {
    "days": {
@@ -371,11 +371,11 @@
     "2026-12-27": 32,
     "2026-12-28": 32,
     "2026-12-29": 30,
-    "2026-12-30": 52
+    "2026-12-30": 93
    },
    "label": "contributions in the last year",
    "source": "calendar",
-   "total": 5541
+   "total": 5582
   },
   "ci": {
    "Anthropic-PerfBench": {
@@ -409,10 +409,10 @@
     "url": "https://github.com/itsoumya-d/HEROS-Firewall/actions/runs/41176874575"
    },
    "HEROS-RL": {
-    "at": "2026-12-29",
+    "at": "2026-12-30",
     "conclusion": "success",
     "state": "pass",
-    "url": "https://github.com/itsoumya-d/HEROS-RL/actions/runs/52640577064"
+    "url": "https://github.com/itsoumya-d/HEROS-RL/actions/runs/52758331631"
    },
    "Mobbin-UI-Compiler": {
     "at": "2026-11-26",
@@ -445,10 +445,10 @@
     "url": "https://github.com/itsoumya-d/edgeinfer/actions/runs/52064064021"
    },
    "factory-monitor": {
-    "at": "2026-12-23",
+    "at": "2026-12-30",
     "conclusion": "success",
     "state": "pass",
-    "url": "https://github.com/itsoumya-d/factory-monitor/actions/runs/51336969236"
+    "url": "https://github.com/itsoumya-d/factory-monitor/actions/runs/52753962984"
    },
    "go-ledger": {
     "at": "2026-11-24",
@@ -460,7 +460,7 @@
     "at": "2026-12-30",
     "conclusion": "success",
     "state": "pass",
-    "url": "https://github.com/itsoumya-d/llm-control-plane/actions/runs/52691255720"
+    "url": "https://github.com/itsoumya-d/llm-control-plane/actions/runs/52758532770"
    },
    "peervault": {
     "at": "2026-12-06",
@@ -635,8 +635,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-29T23:52:32Z",
-    "size": 434,
+    "pushed_at": "2026-12-30T10:59:35Z",
+    "size": 457,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/HEROS-RL"
    },
@@ -739,7 +739,7 @@
     "forks": 0,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T15:06:25Z",
+    "pushed_at": "2026-12-30T14:26:02Z",
     "size": 3116,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/aeo_geo"
@@ -1155,8 +1155,8 @@
     "forks": 0,
     "homepage": "",
     "language": "JavaScript",
-    "pushed_at": "2026-12-29T14:20:14Z",
-    "size": 3818,
+    "pushed_at": "2026-12-30T13:29:07Z",
+    "size": 3819,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
    },
@@ -1195,7 +1195,7 @@
     "homepage": "",
     "language": "TypeScript",
     "pushed_at": "2026-12-30T05:58:14Z",
-    "size": 2155,
+    "size": 2235,
     "stars": 3,
     "url": "https://github.com/itsoumya-d/broadcast-control-service"
    },
@@ -1220,8 +1220,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Java",
-    "pushed_at": "2026-12-30T04:06:46Z",
-    "size": 246,
+    "pushed_at": "2026-12-30T13:18:46Z",
+    "size": 253,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/card-spend-control-guard"
    },
@@ -1246,8 +1246,8 @@
     "forks": 2,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T00:33:58Z",
-    "size": 524,
+    "pushed_at": "2026-12-30T13:51:39Z",
+    "size": 547,
     "stars": 7,
     "url": "https://github.com/itsoumya-d/certiflow-ai"
    },
@@ -1363,8 +1363,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-29T10:58:03Z",
-    "size": 349,
+    "pushed_at": "2026-12-30T08:53:29Z",
+    "size": 380,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
    },
@@ -1389,8 +1389,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-22T12:21:19Z",
-    "size": 202,
+    "pushed_at": "2026-12-30T09:56:43Z",
+    "size": 267,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/commerce-erp-sync"
    },
@@ -1623,8 +1623,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T06:24:01Z",
-    "size": 1547,
+    "pushed_at": "2026-12-30T09:20:12Z",
+    "size": 1576,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/database-operations-sentinel"
    },
@@ -1675,8 +1675,8 @@
     "forks": 0,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-28T23:56:21Z",
-    "size": 301,
+    "pushed_at": "2026-12-30T10:35:57Z",
+    "size": 321,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/document-control-api"
    },
@@ -1688,8 +1688,8 @@
     "forks": 0,
     "homepage": "",
     "language": "C#",
-    "pushed_at": "2026-12-29T14:12:40Z",
-    "size": 300,
+    "pushed_at": "2026-12-30T13:23:46Z",
+    "size": 303,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/dotnet-enterprise-api"
    },
@@ -1831,8 +1831,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T04:38:14Z",
-    "size": 398,
+    "pushed_at": "2026-12-30T10:03:25Z",
+    "size": 438,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/entity-embed-eval"
    },
@@ -2078,8 +2078,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T03:54:49Z",
-    "size": 288,
+    "pushed_at": "2026-12-30T13:37:36Z",
+    "size": 290,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
    },
@@ -2117,8 +2117,8 @@
     "forks": 0,
     "homepage": "https://itsoumya-d.github.io/ghostsearch/",
     "language": "TypeScript",
-    "pushed_at": "2026-12-19T03:40:15Z",
-    "size": 2299,
+    "pushed_at": "2026-12-30T09:51:47Z",
+    "size": 2372,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/ghostsearch"
    },
@@ -2156,8 +2156,8 @@
     "forks": 0,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-26T22:47:34Z",
-    "size": 1339,
+    "pushed_at": "2026-12-30T07:54:32Z",
+    "size": 1383,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/govpass"
    },
@@ -2221,8 +2221,8 @@
     "forks": 0,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T23:45:41Z",
-    "size": 74,
+    "pushed_at": "2026-12-30T13:27:22Z",
+    "size": 76,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/hiring-ops-sentinel"
    },
@@ -2299,8 +2299,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T04:07:16Z",
-    "size": 197,
+    "pushed_at": "2026-12-30T11:15:58Z",
+    "size": 212,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/industrial-telemetry-sentinel"
    },
@@ -2364,8 +2364,8 @@
     "forks": 0,
     "homepage": "",
     "language": "C#",
-    "pushed_at": "2026-12-30T00:05:34Z",
-    "size": 137,
+    "pushed_at": "2026-12-30T13:48:10Z",
+    "size": 139,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
    },
@@ -2429,8 +2429,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-29T23:38:28Z",
-    "size": 1445,
+    "pushed_at": "2026-12-30T06:27:11Z",
+    "size": 1450,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/itsoumya-d"
    },
@@ -2455,8 +2455,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T01:20:25Z",
-    "size": 1612,
+    "pushed_at": "2026-12-30T13:40:58Z",
+    "size": 1616,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
    },
@@ -2520,8 +2520,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T06:01:33Z",
-    "size": 1472,
+    "pushed_at": "2026-12-30T13:20:50Z",
+    "size": 1527,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/llm-control-plane"
    },
@@ -3170,8 +3170,8 @@
     "forks": 0,
     "homepage": "",
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T06:23:12Z",
-    "size": 52,
+    "pushed_at": "2026-12-30T11:17:44Z",
+    "size": 73,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/risk-stream-eval"
    },
@@ -3308,7 +3308,7 @@
    "settlement-ledger-core": {
     "archived": false,
     "default_branch": "main",
-    "description": "",
+    "description": "Idempotent double-entry minor-unit settlement and position ledger core in pure Python with data-driven jurisdictional rule packs.",
     "fork": false,
     "forks": 0,
     "homepage": "",
@@ -3417,8 +3417,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-30T01:59:04Z",
-    "size": 832,
+    "pushed_at": "2026-12-30T11:31:26Z",
+    "size": 867,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/surface-karya"
    },
@@ -3430,8 +3430,8 @@
     "forks": 0,
     "homepage": "",
     "language": "Python",
-    "pushed_at": "2026-12-29T12:27:36Z",
-    "size": 325,
+    "pushed_at": "2026-12-30T11:50:29Z",
+    "size": 373,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/survey-analytics-privacy-runtime"
    },
@@ -3652,7 +3652,7 @@
     "homepage": "",
     "language": "JavaScript",
     "pushed_at": "2026-12-30T05:57:03Z",
-    "size": 198,
+    "size": 199,
     "stars": 0,
     "url": "https://github.com/itsoumya-d/ui-pattern-indexer"
    },
