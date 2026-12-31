@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-30",
+ "synced": "2026-12-31",
  "profile": {
   "login": "itsoumya-d",
   "hf": "itssoumyad",
@@ -209,7 +209,7 @@
   ]
  ],
  "ticker": [
-  "shipping aeo_geo \u00b7 pushed 30 Dec",
+  "shipping aimer-pos-settlement \u00b7 pushed 31 Dec",
   "16/16 flagship systems passing CI right now",
   "2 apps live on the App Store & Google Play"
  ],
@@ -297,7 +297,7 @@
     "Prometheus"
    ],
    "url": "https://github.com/itsoumya-d/llm-control-plane",
-   "pushed_at": "2026-12-30T13:20:50Z",
+   "pushed_at": "2026-12-31T00:42:02Z",
    "stars": 0,
    "language": "Python",
    "ci": "pass"
@@ -500,40 +500,40 @@
  ],
  "recent": [
   {
-   "name": "aeo_geo",
-   "description": "React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review.",
-   "pushed_at": "2026-12-30T14:26:02Z",
-   "url": "https://github.com/itsoumya-d/aeo_geo"
+   "name": "aimer-pos-settlement",
+   "description": "TypeScript/React restaurant POS settlement: GST, split payments, refunds, fees, cash variance",
+   "pushed_at": "2026-12-31T02:33:51Z",
+   "url": "https://github.com/itsoumya-d/aimer-pos-settlement"
   },
   {
-   "name": "certiflow-ai",
-   "description": "AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "pushed_at": "2026-12-30T13:51:39Z",
-   "url": "https://github.com/itsoumya-d/certiflow-ai"
+   "name": "card-spend-control-guard",
+   "description": "Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs.",
+   "pushed_at": "2026-12-31T02:21:16Z",
+   "url": "https://github.com/itsoumya-d/card-spend-control-guard"
+  },
+  {
+   "name": "auction-reliability",
+   "description": "Marketplace reliability platform: outage drills, FinOps cost anomalies, refund SLOs, and country-pack auction guards in TypeScript and Kubernetes.",
+   "pushed_at": "2026-12-31T02:01:19Z",
+   "url": "https://github.com/itsoumya-d/auction-reliability"
   },
   {
    "name": "intercoll-repayment-ops",
    "description": ".NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations",
-   "pushed_at": "2026-12-30T13:48:10Z",
+   "pushed_at": "2026-12-31T01:50:35Z",
    "url": "https://github.com/itsoumya-d/intercoll-repayment-ops"
   },
   {
-   "name": "k8s-runtime-admission-guard",
-   "description": "Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance",
-   "pushed_at": "2026-12-30T13:40:58Z",
-   "url": "https://github.com/itsoumya-d/k8s-runtime-admission-guard"
+   "name": "surface-karya",
+   "description": "Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder)",
+   "pushed_at": "2026-12-31T01:50:20Z",
+   "url": "https://github.com/itsoumya-d/surface-karya"
   },
   {
-   "name": "gcp-workspace-identity-governor",
-   "description": "Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python",
-   "pushed_at": "2026-12-30T13:37:36Z",
-   "url": "https://github.com/itsoumya-d/gcp-workspace-identity-governor"
-  },
-  {
-   "name": "bitwarden-desktop-vault-ipc",
-   "description": "TypeScript secure desktop vault IPC: PBKDF2, HKDF, AES-256-GCM, allowlisted Electron bridge, autotype and audit",
-   "pushed_at": "2026-12-30T13:29:07Z",
-   "url": "https://github.com/itsoumya-d/bitwarden-desktop-vault-ipc"
+   "name": "cloud-workspace-preflight",
+   "description": "Single-command preflight validator for multi-cloud developer workspaces and AI agent sandboxes across AWS, GCP, Azure, and Kubernetes.",
+   "pushed_at": "2026-12-31T01:35:14Z",
+   "url": "https://github.com/itsoumya-d/cloud-workspace-preflight"
   }
  ],
  "languages": [
@@ -575,11 +575,11 @@
   "total": 16
  },
  "activity": {
-  "total": 5582,
+  "total": 5612,
   "label": "contributions in the last year",
   "stats": [
    [
-    "217",
+    "218",
     "active days"
    ],
    [
@@ -587,7 +587,7 @@
     "best day"
    ],
    [
-    "84d",
+    "85d",
     "current streak"
    ]
   ]
@@ -647,7 +647,7 @@
     "this week",
     "today"
    ],
-   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aeo_geo](https://github.com/itsoumya-d/aeo_geo)**: React & TypeScript visibility engine for AI search optimization (AEO/GEO), audit discovery, and report review. \u00b7 pushed 30 Dec 2026\n- **[certiflow-ai](https://github.com/itsoumya-d/certiflow-ai)**: AI-powered compliance automation platform \u2014 autonomous agents verify SOC 2, ISO 27001 controls 24/7 \u00b7 pushed 30 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 30 Dec 2026\n- **[k8s-runtime-admission-guard](https://github.com/itsoumya-d/k8s-runtime-admission-guard)**: Kubernetes validating admission controller enforcing pod security standards, privilege escalation prevention, and runtime compliance \u00b7 pushed 30 Dec 2026\n- **[gcp-workspace-identity-governor](https://github.com/itsoumya-d/gcp-workspace-identity-governor)**: Automated Google Cloud Platform and Workspace identity lifecycle, OU governance, and least-privilege IAM reconciliation engine in Python \u00b7 pushed 30 Dec 2026"
+   "md": "Most recent pushes, straight from the GitHub API:\n\n- **[aimer-pos-settlement](https://github.com/itsoumya-d/aimer-pos-settlement)**: TypeScript/React restaurant POS settlement: GST, split payments, refunds, fees, cash variance \u00b7 pushed 31 Dec 2026\n- **[card-spend-control-guard](https://github.com/itsoumya-d/card-spend-control-guard)**: Java 17 card spend-control and double-entry minor-unit ledger engine with SHA-256 idempotency and declarative policy packs. \u00b7 pushed 31 Dec 2026\n- **[auction-reliability](https://github.com/itsoumya-d/auction-reliability)**: Marketplace reliability platform: outage drills, FinOps cost anomalies, refund SLOs, and country-pack auction guards in TypeScript and Kubernetes. \u00b7 pushed 31 Dec 2026\n- **[intercoll-repayment-ops](https://github.com/itsoumya-d/intercoll-repayment-ops)**: .NET 10 repayment plan, affordability, hardship, field visit and audit service for NZ consumer debt operations \u00b7 pushed 31 Dec 2026\n- **[surface-karya](https://github.com/itsoumya-d/surface-karya)**: Surface + Karya: build plan for a cross-platform Generative UI + HITL agent runtime (Service-as-a-Software, solo India founder) \u00b7 pushed 31 Dec 2026"
   },
   {
    "id": "quality",
@@ -777,7 +777,7 @@
     "cost",
     "observability"
    ],
-   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 30 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 28 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
+   "md": "**AI / LLM platform**: Gateways, routing and retrieval that make LLM features cheaper, observable and auditable.\n\n1. **[LLM Control Plane](https://github.com/itsoumya-d/llm-control-plane)**: One gateway in front of every LLM provider, with failover, rate limits, cost tracking and an audit log.  \n  `45 tests \u00b7 93% coverage \u00b7 Python 3.9\u20133.12 CI` \u00b7 CI passing \u00b7 last push 31 Dec 2026\n2. **[RouteLLM Gateway](https://github.com/itsoumya-d/RouteLLM-Gateway)**: Sends easy prompts to a cheap model and hard ones to a frontier model, so you pay less for the same answers.  \n  `\u221269% cost \u00b7 98% of frontier accuracy kept (synthetic harness)` \u00b7 CI passing \u00b7 last push 28 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/routellm-gateway)\n3. **[GraphRAG CodeAudit](https://github.com/itsoumya-d/GraphRAG-CodeAudit)**: Turns a codebase into a knowledge graph so an AI can answer big-picture audit questions, not just keyword lookups.  \n  `Beats flat RAG on 64 of 100 questions (deterministic rubric)` \u00b7 CI passing \u00b7 last push 16 Dec 2026 \u00b7 [live demo](https://huggingface.co/spaces/itssoumyad/graphrag-codeaudit)"
   },
   {
    "id": "lens:safety",
